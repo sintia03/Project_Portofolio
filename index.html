@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sintia Ningsih — Front-End Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Ambient Background Orbs & Cursor Glow -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- Navbar -->
+    <header class="header" id="header">
+      <nav class="nav container">
+        <a href="#home" class="nav__logo">Sintia<span>.dev</span></a>
+
+        <ul class="nav__menu" id="nav-menu">
+          <li><a href="#home" class="nav__link active-link">Home</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#skills" class="nav__link">Skills</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+
+        <button
+          type="button"
+          class="nav__toggle"
+          id="nav-toggle"
+          aria-label="Buka menu navigasi"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="home section" id="home">
+        <div class="container home__container">
+          <div class="home__content reveal">
+            <span class="home__badge">
+              <span class="pulse-dot"></span> Information Systems &amp;
+              Front-End
+            </span>
+            <h1 class="home__title">
+              Halo, saya <br />
+              <span class="gradient-text">Sintia Ningsih</span>
+            </h1>
+            <p class="home__typing">
+              Saya membangun <span id="typing-text"></span
+              ><span class="cursor-blink">|</span>
+            </p>
+            <p class="home__desc">
+              Mahasiswa S1 Sistem Informasi yang fokus membangun antarmuka web
+              yang bersih, responsif, dan terstruktur menggunakan HTML, CSS, dan
+              JavaScript.
+            </p>
+            <div class="home__actions">
+              <a href="#projects" class="btn btn--primary magnetic"
+                >Lihat Proyek &rarr;</a
+              >
+              <a href="#contact" class="btn btn--ghost magnetic"
+                >Hubungi Saya</a
+              >
+            </div>
+          </div>
+
+          <div class="home__visual reveal">
+            <div class="profile-wrapper">
+              <div class="profile-ring"></div>
+              <div class="profile-frame tilt-card">
+                <img
+                  src="img/yaya.jpeg"
+                  alt="Foto Sintia Ningsih"
+                  class="profile-img"
+                />
+                <div class="floating-badge badge-top">UI/UX Focus</div>
+                <div class="floating-badge badge-bottom">Front-End Dev</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="about section" id="about">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-tag">About Me</span>
+            <h2 class="section-title">Tentang Saya</h2>
+          </div>
+
+          <div class="about__grid">
+            <div class="about__photo reveal">
+              <div class="photo-glow"></div>
+              <img src="img/y.jpeg" alt="Sintia Ningsih" class="tilt-card" />
+            </div>
+
+            <div class="about__body reveal">
+              <h3>Membangun Web yang Rapi &amp; Mudah Digunakan</h3>
+              <p>
+                Sebagai mahasiswa Sistem Informasi, saya terbiasa merancang
+                tampilan antarmuka dengan memperhatikan alur pengguna,
+                konsistensi komponen, serta keterbacaan kode. Saya senang
+                mengerjakan proyek mulai dari sketsa tata letak hingga
+                implementasi halaman web interaktif.
+              </p>
+
+              <dl class="about__meta">
+                <div class="meta-item">
+                  <dt>Nama</dt>
+                  <dd>Sintia Ningsih</dd>
+                </div>
+                <div class="meta-item">
+                  <dt>Program Studi</dt>
+                  <dd>S1 Sistem Informasi</dd>
+                </div>
+                <div class="meta-item">
+                  <dt>Domisili</dt>
+                  <dd>Banten, Indonesia</dd>
+                </div>
+                <div class="meta-item">
+                  <dt>Fokus</dt>
+                  <dd>Front-End &amp; UI/UX</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section class="skills section" id="skills">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-tag">Capabilities</span>
+            <h2 class="section-title">Skills &amp; Tools</h2>
+          </div>
+
+          <div class="skills__grid">
+            <article class="card tilt-card reveal">
+              <span class="card__tag">Core</span>
+              <h3>HTML5</h3>
+              <p>
+                Struktur dokumen semantik, form tervalidasi, dan praktik dasar
+                aksesibilitas web.
+              </p>
+            </article>
+
+            <article class="card tilt-card reveal">
+              <span class="card__tag">Styling</span>
+              <h3>CSS3 &amp; Responsive Design</h3>
+              <p>
+                Flexbox, CSS Grid, CSS variables, dan tata letak adaptif untuk
+                berbagai ukuran layar.
+              </p>
+            </article>
+
+            <article class="card tilt-card reveal">
+              <span class="card__tag">Interactivity</span>
+              <h3>JavaScript (ES6+)</h3>
+              <p>
+                Manipulasi DOM, event listener, filtering data, validasi form,
+                dan penyimpanan lokal.
+              </p>
+            </article>
+
+            <article class="card tilt-card reveal">
+              <span class="card__tag">Version Control</span>
+              <h3>Git &amp; GitHub</h3>
+              <p>
+                Pelacakan riwayat perubahan kode, manajemen branch, dan
+                publikasi repositori proyek.
+              </p>
+            </article>
+
+            <article class="card tilt-card reveal">
+              <span class="card__tag">Design</span>
+              <h3>UI/UX &amp; Figma</h3>
+              <p>
+                Wireframing, pemilihan tipografi, sistem warna, dan penyusunan
+                komponen antarmuka.
+              </p>
+            </article>
+
+            <article class="card tilt-card reveal">
+              <span class="card__tag">Framework</span>
+              <h3>Bootstrap &amp; Tailwind CSS</h3>
+              <p>
+                Penyusunan komponen antarmuka yang konsisten dan cepat berbasis
+                grid serta utility.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="projects section" id="projects">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-tag">Portfolio</span>
+            <h2 class="section-title">Selected Projects</h2>
+          </div>
+
+          <div class="filters reveal" id="project-filters">
+            <button type="button" class="filter-btn active" data-filter="all">
+              Semua (5)
+            </button>
+            <button type="button" class="filter-btn" data-filter="system">
+              Sistem Informasi
+            </button>
+            <button type="button" class="filter-btn" data-filter="landing">
+              Landing Page
+            </button>
+            <button type="button" class="filter-btn" data-filter="app">
+              Web App
+            </button>
+          </div>
+
+          <div class="projects__grid">
+            <article
+              class="project-card tilt-card reveal"
+              data-category="system"
+            >
+              <div class="project-banner banner-1">
+                <span>EduLib</span>
+              </div>
+              <div class="project-body">
+                <span class="project-cat">Sistem Informasi</span>
+                <h3>Sistem Informasi Perpustakaan Kampus</h3>
+                <p>
+                  Katalog buku digital untuk mencari judul, mengecek status
+                  ketersediaan, dan melihat detail ringkasan buku.
+                </p>
+                <div class="project-stack">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+                <div class="project-foot">
+                  <button
+                    type="button"
+                    class="link-btn detail-btn"
+                    data-title="Sistem Informasi Perpustakaan Kampus (EduLib)"
+                    data-cat="Sistem Informasi"
+                    data-desc="Antarmuka katalog digital untuk mempermudah mahasiswa menelusuri koleksi buku dan status ketersediaan secara jelas."
+                    data-stack="HTML5, CSS3, JavaScript"
+                  >
+                    Detail Proyek &rarr;
+                  </button>
+                  <a
+                    href="https://github.com"
+                    target="_blank"
+                    rel="noopener"
+                    class="link-muted"
+                    >GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="project-card tilt-card reveal"
+              data-category="landing"
+            >
+              <div class="project-banner banner-2">
+                <span>Kopi Senja</span>
+              </div>
+              <div class="project-body">
+                <span class="project-cat">Landing Page</span>
+                <h3>Kopi Senja — Website Profil Kafe</h3>
+                <p>
+                  Halaman profil kedai kopi dengan tata letak responsif yang
+                  menampilkan menu unggulan, jam buka, dan lokasi.
+                </p>
+                <div class="project-stack">
+                  <span>HTML</span>
+                  <span>CSS Grid</span>
+                  <span>JavaScript</span>
+                </div>
+                <div class="project-foot">
+                  <button
+                    type="button"
+                    class="link-btn detail-btn"
+                    data-title="Kopi Senja — Website Profil Kafe"
+                    data-cat="Landing Page"
+                    data-desc="Landing page responsif untuk menampilkan identitas merek, daftar menu favorit, serta informasi kunjungan."
+                    data-stack="HTML5, CSS Grid, JavaScript"
+                  >
+                    Detail Proyek &rarr;
+                  </button>
+                  <a
+                    href="https://github.com"
+                    target="_blank"
+                    rel="noopener"
+                    class="link-muted"
+                    >GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card tilt-card reveal" data-category="app">
+              <div class="project-banner banner-3">
+                <span>TaskFlow</span>
+              </div>
+              <div class="project-body">
+                <span class="project-cat">Web App</span>
+                <h3>TaskFlow — Aplikasi Tugas Harian</h3>
+                <p>
+                  Aplikasi pencatat tugas harian untuk menambah, menandai
+                  selesai, menyaring, dan menghapus daftar tugas.
+                </p>
+                <div class="project-stack">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+                <div class="project-foot">
+                  <button
+                    type="button"
+                    class="link-btn detail-btn"
+                    data-title="TaskFlow — Aplikasi Tugas Harian"
+                    data-cat="Web App"
+                    data-desc="Aplikasi manajemen tugas berbasis web dengan interaksi DOM yang ringan dan terstruktur."
+                    data-stack="HTML5, CSS3, JavaScript"
+                  >
+                    Detail Proyek &rarr;
+                  </button>
+                  <a
+                    href="https://github.com"
+                    target="_blank"
+                    rel="noopener"
+                    class="link-muted"
+                    >GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card tilt-card reveal" data-category="app">
+              <div class="project-banner banner-4">
+                <span>FitCalc</span>
+              </div>
+              <div class="project-body">
+                <span class="project-cat">Web App</span>
+                <h3>Kalkulator BMI &amp; Kebutuhan Kalori</h3>
+                <p>
+                  Kalkulator web interaktif untuk menghitung Indeks Massa Tubuh
+                  dan estimasi kebutuhan kalori harian pengguna.
+                </p>
+                <div class="project-stack">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+                <div class="project-foot">
+                  <button
+                    type="button"
+                    class="link-btn detail-btn"
+                    data-title="Kalkulator BMI & Kebutuhan Kalori"
+                    data-cat="Web App"
+                    data-desc="Perhitungan BMI dan perkiraan kalori harian secara instan berdasarkan input data pengguna."
+                    data-stack="HTML5, CSS3, JavaScript"
+                  >
+                    Detail Proyek &rarr;
+                  </button>
+                  <a
+                    href="https://github.com"
+                    target="_blank"
+                    rel="noopener"
+                    class="link-muted"
+                    >GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="project-card tilt-card reveal"
+              data-category="system"
+            >
+              <div class="project-banner banner-5">
+                <span>HMTI Portal</span>
+              </div>
+              <div class="project-body">
+                <span class="project-cat">Sistem Informasi</span>
+                <h3>Website Profil Organisasi Mahasiswa</h3>
+                <p>
+                  Portal informasi organisasi yang memuat profil, program kerja,
+                  galeri kegiatan, dan kontak pengurus.
+                </p>
+                <div class="project-stack">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                </div>
+                <div class="project-foot">
+                  <button
+                    type="button"
+                    class="link-btn detail-btn"
+                    data-title="Website Profil Organisasi Mahasiswa (HMTI)"
+                    data-cat="Sistem Informasi"
+                    data-desc="Media informasi terpusat untuk publikasi program kerja dan dokumentasi kegiatan organisasi."
+                    data-stack="HTML5, CSS3, JavaScript"
+                  >
+                    Detail Proyek &rarr;
+                  </button>
+                  <a
+                    href="https://github.com"
+                    target="_blank"
+                    rel="noopener"
+                    class="link-muted"
+                    >GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="contact section" id="contact">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-tag">Contact</span>
+            <h2 class="section-title">Hubungi Saya</h2>
+          </div>
+
+          <div class="contact__grid">
+            <div class="contact__info reveal">
+              <h3>Terbuka untuk Diskusi &amp; Kolaborasi</h3>
+              <p>
+                Silakan kirim pesan melalui formulir di samping untuk peluang
+                magang, proyek web, atau diskusi lainnya.
+              </p>
+
+              <ul class="contact__list">
+                <li><strong>Email:</strong> sintia.ningsih@example.com</li>
+                <li><strong>GitHub:</strong> github.com/sintianingsih-dev</li>
+                <li>
+                  <strong>LinkedIn:</strong> linkedin.com/in/sintianingsih
+                </li>
+                <li><strong>Lokasi:</strong> Banten, Indonesia</li>
+              </ul>
+            </div>
+
+            <form class="contact__form reveal" id="contact-form">
+              <div class="field">
+                <label for="name">Nama Lengkap</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Nama Anda"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="nama@email.com"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label for="subject">Subjek</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  placeholder="Topik pesan"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label for="message">Pesan</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Tulis pesan Anda..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full">
+                Kirim Pesan
+              </button>
+              <p class="form-status" id="form-status" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div>
+          <a href="#home" class="footer__logo">Sintia<span>.dev</span></a>
+          <p class="footer__copy">
+            &copy; 2026 Sintia Ningsih. Built with HTML, CSS &amp; JavaScript.
+          </p>
+        </div>
+
+        <ul class="footer__nav">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <!-- Modal Detail Proyek -->
+    <div class="modal" id="project-modal" aria-hidden="true">
+      <div class="modal__backdrop" id="modal-backdrop"></div>
+      <div class="modal__box">
+        <button
+          type="button"
+          class="modal__close"
+          id="modal-close"
+          aria-label="Tutup modal"
+        >
+          &times;
+        </button>
+        <span class="modal__cat" id="modal-cat"></span>
+        <h3 id="modal-title"></h3>
+        <p id="modal-desc"></p>
+        <p class="modal__stack">
+          <strong>Teknologi:</strong> <span id="modal-stack"></span>
+        </p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
